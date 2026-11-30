@@ -73,8 +73,8 @@ async function fetchBingZhCn() {
       if (!resp.ok) continue;
       const json = await resp.json();
       for (const img of json.images || []) {
-        if (!img.urlbase || !img.startdate) continue;
-        const rawDate = String(img.startdate);
+        if (!img.urlbase || !(img.enddate || img.startdate)) continue;
+        const rawDate = String(img.enddate || img.startdate);
         const date =
           rawDate.length === 8
             ? `${rawDate.slice(0, 4)}-${rawDate.slice(4, 6)}-${rawDate.slice(6, 8)}`
