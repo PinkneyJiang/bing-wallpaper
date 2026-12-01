@@ -1,5 +1,23 @@
 [
   {
+    "urlbase": "/th?id=OHR.ValettaSunrise_ZH-CN2806828520",
+    "title": "瓦莱塔的黎明",
+    "copyright": "瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)",
+    "copyrightLink": "https://www.bing.com/search?q=%E7%93%A6%E8%8E%B1%E5%A1%94+%E9%A9%AC%E8%80%B3%E4%BB%96&form=hpcapt&mkt=zh-cn",
+    "date": "2026-12-02",
+    "category": "城市建筑",
+    "featured": true
+  },
+  {
+    "urlbase": "/th?id=OHR.EmperorAntarctica_ZH-CN2597241765",
+    "title": "帝企鹅的家园",
+    "copyright": "帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)",
+    "copyrightLink": "https://www.bing.com/search?q=%E5%8D%97%E6%9E%81%E6%B4%B2%E6%97%A5&form=hpcapt&mkt=zh-cn",
+    "date": "2026-12-01",
+    "category": "动物生灵",
+    "featured": false
+  },
+  {
     "urlbase": "/th?id=OHR.QuiraingSkye_ZH-CN0793055710",
     "title": "滑移中的斯凯岛",
     "copyright": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)",
@@ -60,7 +78,7 @@
     "copyrightLink": "https://www.bing.com/search?q=%E6%AC%A7%E4%BA%9A%E7%BA%A2%E6%9D%BE%E9%BC%A0&form=hpcapt&mkt=zh-cn",
     "date": "2026-11-24",
     "category": "动物生灵",
-    "featured": true
+    "featured": false
   },
   {
     "urlbase": "/th?id=OHR.FibonacciFern_ZH-CN3882237848",
@@ -69,7 +87,7 @@
     "copyrightLink": "https://www.bing.com/search?q=%E6%96%90%E6%B3%A2%E9%82%A3%E5%A5%91%E6%97%A5&form=hpcapt&mkt=zh-cn",
     "date": "2026-11-23",
     "category": "自然风景",
-    "featured": false
+    "featured": true
   },
   {
     "urlbase": "/th?id=OHR.JustaHermitage_ZH-CN3751022621",
