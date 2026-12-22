@@ -9,7 +9,7 @@
 
 <p>
   <a href="https://sitetemplates.cn/wallpapers"><img src="https://img.shields.io/badge/✨_在线画廊-sitetemplates.cn%2Fwallpapers-0ea5e9?style=for-the-badge" alt="在线壁纸画廊" /></a>
-  <img src="https://img.shields.io/badge/已归档-2143_期-10b981?style=for-the-badge" alt="归档期数" />
+  <img src="https://img.shields.io/badge/已归档-2144_期-10b981?style=for-the-badge" alt="归档期数" />
   <img src="https://img.shields.io/badge/画质-4K_UHD_%2F_1080P-6366f1?style=for-the-badge" alt="4K 原图" />
   <img src="https://img.shields.io/badge/更新频率-每日自动-f59e0b?style=for-the-badge" alt="每日更新" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-zinc?style=for-the-badge" alt="MIT License" /></a>
@@ -21,21 +21,21 @@
 
 ---
 
-## ✨ 今日精选封面 · 2026-12-21
+## ✨ 今日精选封面 · 2026-12-22
 
 <div align="center">
-<a href="https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg">
-  <img src="https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg" alt="班夫的美景" width="880" />
+<a href="https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg">
+  <img src="https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg" alt="最长之夜的金色光芒" width="880" />
 </a>
 </div>
 
-> **班夫的美景**（🏷️ 海洋湖泊）  
-> 梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)
+> **最长之夜的金色光芒**（🏷️ 海洋湖泊）  
+> 七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)
 
 <div align="center">
-<a href="https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg"><strong>📥 下载 4K 超清原图 (UHD)</strong></a> &nbsp;·&nbsp; 
-<a href="https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg"><strong>🖼️ 1080P 高清大图</strong></a> &nbsp;·&nbsp; 
-<a href="https://www.bing.com/search?q=%E6%A2%A6%E8%8E%B2%E6%B9%96+%E7%8F%AD%E5%A4%AB%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn"><strong>🌐 必应故事详情</strong></a> &nbsp;·&nbsp; 
+<a href="https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg"><strong>📥 下载 4K 超清原图 (UHD)</strong></a> &nbsp;·&nbsp; 
+<a href="https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg"><strong>🖼️ 1080P 高清大图</strong></a> &nbsp;·&nbsp; 
+<a href="https://www.bing.com/search?q=%E5%86%AC%E8%87%B3&form=hpcapt&mkt=zh-cn"><strong>🌐 必应故事详情</strong></a> &nbsp;·&nbsp; 
 <a href="https://sitetemplates.cn/wallpapers"><strong>✨ 在线画廊预览</strong></a>
 </div>
 
@@ -45,6 +45,14 @@
 
 <table>
 <tr>
+<td width="33%" align="center" valign="top">
+<a href="https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg" title="最长之夜的金色光芒">
+<img src="https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_400x240.jpg" alt="最长之夜的金色光芒" width="100%" />
+</a><br />
+<strong>最长之夜的金色光芒</strong><br />
+<sub>📅 2026-12-22 · 🏷️ 海洋湖泊</sub><br />
+<a href="https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg"><code>1080P</code></a>
+</td>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg" title="班夫的美景">
 <img src="https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_400x240.jpg" alt="班夫的美景" width="100%" />
@@ -61,6 +69,8 @@
 <sub>📅 2026-12-20 · 🏷️ 星空极光</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg"><code>1080P</code></a>
 </td>
+</tr>
+<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg" title="黑白相映的冬天">
 <img src="https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_400x240.jpg" alt="黑白相映的冬天" width="100%" />
@@ -69,8 +79,6 @@
 <sub>📅 2026-12-19 · 🏷️ 动物生灵</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg"><code>1080P</code></a>
 </td>
-</tr>
-<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg" title="灵感闪耀的光芒">
 <img src="https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_400x240.jpg" alt="灵感闪耀的光芒" width="100%" />
@@ -87,6 +95,8 @@
 <sub>📅 2026-12-17 · 🏷️ 海洋湖泊</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg"><code>1080P</code></a>
 </td>
+</tr>
+<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg" title="白雪与山辉">
 <img src="https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_400x240.jpg" alt="白雪与山辉" width="100%" />
@@ -95,8 +105,6 @@
 <sub>📅 2026-12-16 · 🏷️ 星空极光</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg"><code>1080P</code></a>
 </td>
-</tr>
-<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg" title="黑森林中的璀璨灯火">
 <img src="https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_400x240.jpg" alt="黑森林中的璀璨灯火" width="100%" />
@@ -113,6 +121,8 @@
 <sub>📅 2026-12-14 · 🏷️ 动物生灵</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.jpg"><code>1080P</code></a>
 </td>
+</tr>
+<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg" title="身形虽小，强健坚韧">
 <img src="https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_400x240.jpg" alt="身形虽小，强健坚韧" width="100%" />
@@ -121,8 +131,6 @@
 <sub>📅 2026-12-13 · 🏷️ 海洋湖泊</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg"><code>1080P</code></a>
 </td>
-</tr>
-<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg" title="礼赞节日宠儿">
 <img src="https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_400x240.jpg" alt="礼赞节日宠儿" width="100%" />
@@ -139,6 +147,8 @@
 <sub>📅 2026-12-11 · 🏷️ 城市建筑</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg"><code>1080P</code></a>
 </td>
+</tr>
+<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg" title="荒野的呼吸">
 <img src="https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_400x240.jpg" alt="荒野的呼吸" width="100%" />
@@ -147,8 +157,6 @@
 <sub>📅 2026-12-10 · 🏷️ 动物生灵</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg"><code>1080P</code></a>
 </td>
-</tr>
-<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg" title="历史的金色光芒">
 <img src="https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_400x240.jpg" alt="历史的金色光芒" width="100%" />
@@ -165,6 +173,8 @@
 <sub>📅 2026-12-08 · 🏷️ 星空极光</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg"><code>1080P</code></a>
 </td>
+</tr>
+<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg" title="冬日的静谧雪境">
 <img src="https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_400x240.jpg" alt="冬日的静谧雪境" width="100%" />
@@ -173,8 +183,6 @@
 <sub>📅 2026-12-07 · 🏷️ 自然风景</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg"><code>1080P</code></a>
 </td>
-</tr>
-<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg" title="童话般的全景">
 <img src="https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_400x240.jpg" alt="童话般的全景" width="100%" />
@@ -191,6 +199,8 @@
 <sub>📅 2026-12-05 · 🏷️ 海洋湖泊</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg"><code>1080P</code></a>
 </td>
+</tr>
+<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg" title="让野外的斑点身影长存">
 <img src="https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_400x240.jpg" alt="让野外的斑点身影长存" width="100%" />
@@ -199,8 +209,6 @@
 <sub>📅 2026-12-04 · 🏷️ 动物生灵</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1920x1080.jpg"><code>1080P</code></a>
 </td>
-</tr>
-<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg" title="扎根历史">
 <img src="https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_400x240.jpg" alt="扎根历史" width="100%" />
@@ -217,6 +225,8 @@
 <sub>📅 2026-12-02 · 🏷️ 城市建筑</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg"><code>1080P</code></a>
 </td>
+</tr>
+<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg" title="帝企鹅的家园">
 <img src="https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_400x240.jpg" alt="帝企鹅的家园" width="100%" />
@@ -225,8 +235,6 @@
 <sub>📅 2026-12-01 · 🏷️ 动物生灵</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg"><code>1080P</code></a>
 </td>
-</tr>
-<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg" title="滑移中的斯凯岛">
 <img src="https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_400x240.jpg" alt="滑移中的斯凯岛" width="100%" />
@@ -243,6 +251,8 @@
 <sub>📅 2026-11-29 · 🏷️ 海洋湖泊</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg"><code>1080P</code></a>
 </td>
+</tr>
+<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg" title="跨越时光的桥梁">
 <img src="https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_400x240.jpg" alt="跨越时光的桥梁" width="100%" />
@@ -251,8 +261,6 @@
 <sub>📅 2026-11-28 · 🏷️ 海洋湖泊</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1920x1080.jpg"><code>1080P</code></a>
 </td>
-</tr>
-<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_UHD.jpg" title="灰金交织的峡谷">
 <img src="https://cn.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_400x240.jpg" alt="灰金交织的峡谷" width="100%" />
@@ -269,6 +277,8 @@
 <sub>📅 2026-11-26 · 🏷️ 海洋湖泊</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.RFHilo_ZH-CN5962114314_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.RFHilo_ZH-CN5962114314_1920x1080.jpg"><code>1080P</code></a>
 </td>
+</tr>
+<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_UHD.jpg" title="美国西南部的一场雪">
 <img src="https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_400x240.jpg" alt="美国西南部的一场雪" width="100%" />
@@ -277,8 +287,6 @@
 <sub>📅 2026-11-25 · 🏷️ 星空极光</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_1920x1080.jpg"><code>1080P</code></a>
 </td>
-</tr>
-<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_UHD.jpg" title="秋日的保护色">
 <img src="https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_400x240.jpg" alt="秋日的保护色" width="100%" />
@@ -295,14 +303,6 @@
 <sub>📅 2026-11-23 · 🏷️ 自然风景</sub><br />
 <a href="https://cn.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_1920x1080.jpg"><code>1080P</code></a>
 </td>
-<td width="33%" align="center" valign="top">
-<a href="https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_UHD.jpg" title="海浪间的庇护所">
-<img src="https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_400x240.jpg" alt="海浪间的庇护所" width="100%" />
-</a><br />
-<strong>海浪间的庇护所</strong><br />
-<sub>📅 2026-11-22 · 🏷️ 海洋湖泊</sub><br />
-<a href="https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_UHD.jpg"><code>4K 原图</code></a> · <a href="https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_1920x1080.jpg"><code>1080P</code></a>
-</td>
 </tr>
 </table>
 
@@ -313,7 +313,7 @@
 <details open>
 <summary><strong>📂 2026 年归档</strong></summary>
 
-[📅 2026-12（21 期）](archives/2026/2026-12.md) · [📅 2026-11（29 期）](archives/2026/2026-11.md) · [📅 2026-10（31 期）](archives/2026/2026-10.md) · [📅 2026-09（30 期）](archives/2026/2026-09.md) · [📅 2026-08（31 期）](archives/2026/2026-08.md) · [📅 2026-07（31 期）](archives/2026/2026-07.md) · [📅 2026-06（30 期）](archives/2026/2026-06.md) · [📅 2026-05（31 期）](archives/2026/2026-05.md) · [📅 2026-04（30 期）](archives/2026/2026-04.md) · [📅 2026-03（30 期）](archives/2026/2026-03.md) · [📅 2026-02（28 期）](archives/2026/2026-02.md) · [📅 2026-01（31 期）](archives/2026/2026-01.md)
+[📅 2026-12（22 期）](archives/2026/2026-12.md) · [📅 2026-11（29 期）](archives/2026/2026-11.md) · [📅 2026-10（31 期）](archives/2026/2026-10.md) · [📅 2026-09（30 期）](archives/2026/2026-09.md) · [📅 2026-08（31 期）](archives/2026/2026-08.md) · [📅 2026-07（31 期）](archives/2026/2026-07.md) · [📅 2026-06（30 期）](archives/2026/2026-06.md) · [📅 2026-05（31 期）](archives/2026/2026-05.md) · [📅 2026-04（30 期）](archives/2026/2026-04.md) · [📅 2026-03（30 期）](archives/2026/2026-03.md) · [📅 2026-02（28 期）](archives/2026/2026-02.md) · [📅 2026-01（31 期）](archives/2026/2026-01.md)
 
 </details>
 
